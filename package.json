@@ -1,0 +1,16 @@
+{
+  "name": "lyz-store-calculadora",
+  "version": "1.0.0",
+  "description": "Calculadora de Conversão Lyz Store",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "express": "^4.22.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
